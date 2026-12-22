@@ -6,7 +6,7 @@ Version:	4.20.1
 Release:	1
 License:	GPLv2+
 Group:		Graphical desktop/Xfce
-URL:		https://www.xfce.org
+URL:		https://gitlab.xfce.org/apps/xfce4-mixer
 Source0:	https://archive.xfce.org/src/apps/%{name}/%{url_ver}/%{name}-%{version}.tar.bz2
 BuildRequires:  meson
 BuildRequires:	pkgconfig(glib-2.0)
